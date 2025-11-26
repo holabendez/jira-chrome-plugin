@@ -10,10 +10,10 @@ This is a simple Chrome extension designed to enhance your workflow with Jira. T
 
 ## Installation
 
-1. Clone or download this repository.
+1. Download [jira-copy.zip](./jira-copy.zip) and extract the contents.
 2. Open Google Chrome and go to `chrome://extensions/`.
 3. Enable "Developer mode" (top right).
-4. Click "Load unpacked" and select the project directory.
+4. Click "Load unpacked" and select the extracted directory.
 
 ## Usage
 
